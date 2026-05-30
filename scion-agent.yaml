@@ -1,0 +1,15 @@
+agent:
+  name: my-opencode
+  harness: custom
+  runtime:
+    profile: default
+    # Force Scion to bypass default entrypoint wrapper layers and invoke node/npx directly
+    command: ["npx", "opencode-ai@latest"]
+    volumes:
+      - "/home/scorpion/.opencode:/home/scorpion/.opencode"
+      - "/home/scorpion/.config:/home/scorpion/.config"
+    env:
+      - name: OPENCODE_OFFLINE_MODE
+        value: "true"
+      - name: HOME
+        value: "/home/scorpion"

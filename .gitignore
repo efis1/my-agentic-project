@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets/*
+!secrets/README.md
+
+# Logs and runtime noise
+*.log
+.agent/logs/*
+.agent/runs/*
+artifacts/logs/*
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Python/cache noise
+__pycache__/
+*.pyc
+.cache/
+
+# Local frontier-agent credentials - required locally, never commit
+.gemini/
+gemini_auth.json
+oauth_creds.json
+*.token
+*.credentials.json
+
+# Local Gemini fix Dockerfile - do not commit
+Dockerfile.gemini-fix
